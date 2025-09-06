@@ -1,0 +1,213 @@
+.cont4 {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.cont1 {
+    width: 88%;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.imgkollege {
+    margin-right: 50px;
+    width: 700px;
+    height: 400px;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.182);
+    background: center/cover url("/static/img/kollege.jpg");
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.547);
+    transition: transform 0.3s ease, filter 0.5s ease;
+}
+
+.imgkollege:hover {
+    transform: scale(1.03);
+}
+
+.text p {
+    font-size: 17px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    transform: translateY(-10px);
+    transition: transform 0.8s ease, opacity 0.8s ease;
+    opacity: 0;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 30px;
+    color: rgb(255, 255, 255);
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.888);
+    background: linear-gradient(30deg, rgba(1, 1, 255, 0.538), rgba(59, 57, 172, 0.507), rgba(68, 0, 255, 0.511));
+    backdrop-filter: blur(40px);
+    background-color: white;
+}
+
+.text h1 {
+    transform: translateY(-10px);
+    transition: transform 0.8s ease, opacity 0.8s ease;
+    opacity: 0;
+    margin-bottom: 20px;
+}
+
+@media(max-width: 1150px) {
+    .cont1 {
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .text {
+        text-align: center;
+        width: 80%;
+    }
+    .text h1 {
+        font-size: 20px;
+        font-weight: 900;
+        text-align: center;
+    }
+    .imgkollege {
+        margin-right: 0;
+    }
+}
+
+@media(max-width: 800px) {
+    .imgkollege {
+        width: 500px;
+        height: 350px;
+    }
+}
+
+@media(max-width: 500px) {
+    .imgkollege {
+        width: 300px;
+        height: 200px;
+    }
+}
+
+.cont5 {
+    margin-top: 20px;
+    width: 100%;
+    height: auto;
+}
+
+.info {
+    display: flex;
+    width: 100%;
+    height: auto;
+    align-items: center;
+    justify-content: center;
+}
+
+.webdev {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.webdev h1 {
+    color: rgb(60, 60, 60);
+    margin-bottom: 10px;
+    transform: translateY(-10px);
+    transition: transform 0.8s ease, opacity 0.8s ease;
+    opacity: 0;
+}
+
+.WebDeveloper {
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.627);
+    background: center/cover url("/static/img/web-developer.jpg");
+    transition: transform 0.3s ease, opacity 0.5s ease, top 0.5s ease;
+    position: relative;
+    top: 5px;
+    opacity: 0;
+}
+
+.WebDeveloper:hover {
+    transform: scale(1.03);
+}
+
+.AIdev {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.AIdev h1 {
+    color: rgb(60, 60, 60);
+    margin-bottom: 10px;
+    transform: translateY(-10px);
+    transition: transform 0.8s ease, opacity 0.8s ease;
+    opacity: 0;
+}
+
+.AIDev {
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.627);
+    background: center/cover url("/static/img/AI-dev.jpg");
+    transition: transform 0.3s ease, opacity 0.5s ease, top 0.5s ease;
+    position: relative;
+    top: 5px;
+    opacity: 0;}
+
+.AIDev:hover {
+    transform: scale(1.03);
+}
+
+
+.UXUI {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.UXUI h1 {
+    color: rgb(60, 60, 60);
+    margin-bottom: 10px;
+    transform: translateY(-10px);
+    transition: transform 0.8s ease, opacity 0.8s ease;
+    opacity: 0;
+}
+
+.UxUi {
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.627);
+    background: center/cover url("/static/img/UXUI.png");
+    transition: transform 0.3s ease, opacity 0.5s ease, top 0.5s ease;
+    position: relative;
+    top: 5px;
+    opacity: 0;}
+
+.UxUi:hover {
+    transform: scale(1.03);
+}
+
+@media(max-width: 500px) {
+    .WebDeveloper {
+        width: 300px;
+        height: 160px;
+    }
+    .AIDev {
+        width: 300px;
+        height: 160px;
+    }
+    .UxUi {
+        width: 300px;
+        height: 160px;
+    }
+}

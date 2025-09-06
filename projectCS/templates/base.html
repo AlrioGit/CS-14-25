@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{url_for('static', filename='main.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='header.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='footer.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='home.css')}}">
+    <link rel="stylesheet" href="{{url_for('static', filename='menu_burger.css')}}">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="shortcut icon" href="{{url_for('static', filename='img/cropped-2.png')}}" type="image/x-icon">
+    <title>{% block title %}{% endblock %}</title>
+</head>
+<body>
+    <div id="cont2" class="cont2"></div>
+        <div class="menu" id="menu">
+            <ul id="links">
+                <li><a href="{{url_for('main.home')}}"><i class="bi bi-house-door-fill"></i> Главная</a></li>
+                <li><a href="#"><i class="bi bi-cup-hot-fill"></i> Про нас</a></li>
+                <li><a href="#"><i class="bi bi-discord"></i> Соц-сети</a></li>
+                <li><a href="#"><i class="bi bi-clipboard-check-fill"></i> Услуги</a></li>
+                <li><a href="#"><i class="bi bi-folder-fill"></i> Приколы</a></li>
+            </ul>
+        </div>
+    <div class="web">
+        <div class="container">
+            <header id="header">
+                <div class="logo">
+                    <a href="{{url_for('main.home')}}"><div class="imgicon"></div></a>
+                    <div class="cs1415"><p><span style="color: blue;">C</span>S <span style="color: blue;">1</span>4-2<span style="color: blue;">5</span></p></div>
+                </div>
+                <ul>
+                    <li><a href="#">ГЛАВНАЯ</a></li>
+                    <li><a href="#">ПРО НАС</a></li>
+                    <li><a href="#">УСЛУГИ</a></li>
+                    <li><a href="#">ПРИКОЛЫ</a></li>
+                    <button id="burgerMenu2" class="burger_menu2">ЕЩЕ</button>
+                </ul>
+                <div id="cont3" class="cont3"></div>
+                    <div id="menu2" class="menu2">
+                        <li><a href="{{url_for('main.home')}}"><i class="bi bi-house-door-fill"></i> Главная</a></li>
+                        <li><a href="#"><i class="bi bi-cup-hot-fill"></i> Про нас</a></li>
+                        <li><a href="#"><i class="bi bi-discord"></i> Соц-сети</a></li>
+                        <li><a href="#"><i class="bi bi-clipboard-check-fill"></i> Услуги</a></li>
+                        <li><a href="#"><i class="bi bi-folder-fill"></i> Приколы</a></li>
+                    </div>
+                <button id="burgerMenu" class="burger_menu"><i class="bi bi-list"></i></button>
+            </header>
+
+            {% block body %}{% endblock %}
+
+            <footer>
+                <div class="container2">
+                    <div class="kg"></div>
+                    <h1>KYRGYZSTAN</h1>
+                </div>
+                <div class="info">
+                    <div class="contacts">
+                        <div><p><i class="bi bi-telephone-fill" style="color: rgb(13, 0, 133);"></i> ГЛАВНЫЕ КОНТАКТЫ</p></div>
+                        <div><p>+996 708 700 848</p></div>
+                        <div><p>+996 501 030 840</p></div>
+                    </div>
+                    <div class="jobtime">
+                        <div><p><i class="bi bi-calendar-date-fill" style="color: rgb(13, 0, 133);"></i> ВРЕМЯ РАБОТЫ</p></div>
+                        <div><p>ПОНЕДЕЛЬНИК-ПЯТНИЦА</p></div>
+                        <div><p>9:00-20:00</p></div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+    <script src="{{url_for('static', filename = 'JavaScript/function_of_menu.js')}}"></script>
+    <script src="{{url_for('static', filename = 'JavaScript/function_of_menu2.js')}}"></script>
+    <script src="{{url_for('static', filename = 'JavaScript/animations.js')}}"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: auto;
+    margin-top: 50px;
+    border-radius: 10px 10px 0 0;
+    box-shadow: 0 0 10px black;
+    background-color: white;
+}
+
+.container2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container2 h1 {
+    font-size: 50px;
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.608);
+}
+
+.kg {
+    margin: 30px;
+    width: 180px;
+    height: 100px;
+    border: 5px solid black;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.499);
+    background: center/cover url("/static/img/2019-01-25_14-50-57_800772.jpg");
+}
+
+.info {
+    display: flex;
+    gap: 80px;
+}
+
+.jobtime {
+    font-size: 18px;
+    font-weight: 700;
+    margin-right: 60px;
+}
+
+.jobtime div {
+    margin-bottom: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.contacts {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.contacts div {
+    margin-bottom: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+@media (max-width: 600px) {
+    .container2 h1 {
+        font-size: 30px;
+        margin-bottom: -10px;
+    }
+}
+
+@media(max-width: 1300px) {
+    footer {
+        display: flex;
+        flex-direction: column;
+    }
+    .container2 {
+        display: flex;
+        flex-direction: column;
+        margin: 0 0 40px 0;
+    }
+    .info {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .jobtime {
+        margin: 0 0 30px 0;
+    }
+}
